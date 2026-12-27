@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="662" viewBox="0 0 1100 662" role="img" aria-labelledby="heading desc">
+<title id="heading">西窗光线落点的变化 · A ray from the west window</title>
+<desc id="desc">沿着同一条光线剖开。原先它落在 78 厘米高的柜顶，移开矮柜后落在南墙离地 11 厘米处。</desc>
+<rect width="1100" height="662" fill="#f4f0e7"/>
+<g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#273e37">
+  <rect x="104" y="58" width="558" height="538" fill="#fffcf6"/>
+  <path d="M104 58V596H662V58" fill="none" stroke="#35483d" stroke-width="7"/>
+  <path d="M104 58V409" stroke="#89bcc7" stroke-width="10"/>
+  <path d="M104 100.8H662 M104 408.8H662 M104 568.82H662" stroke="#d4cdbf" stroke-dasharray="4 6"/>
+  <g font-size="20" text-anchor="end">
+    <text x="84" y="108">2.06</text><text x="84" y="416">0.78</text>
+    <text x="84" y="575">0.11</text><text x="84" y="604">0</text>
+    <text x="84" y="55">m</text>
+  </g>
+  <rect x="450.2" y="408.8" width="143.7" height="187.2" fill="#ebd7b7" fill-opacity=".7" stroke="#96734c" stroke-width="2" stroke-dasharray="7 6"/>
+  <path d="M104 100.8L471.06 408.8" stroke="#be571b" stroke-width="5"/>
+  <path d="M471.06 408.8L661.77 568.82" stroke="#167363" stroke-width="5" stroke-dasharray="10 6"/>
+  <circle cx="104" cy="100.8" r="8.5" fill="#be571b"/>
+  <circle cx="471.06" cy="408.8" r="10" fill="#be571b" stroke="#fffcf6" stroke-width="3"/>
+  <circle cx="661.77" cy="568.82" r="10" fill="#167363" stroke="#fffcf6" stroke-width="3"/>
+  <g font-size="22">
+    <text x="138" y="92">西窗</text>
+    <text x="636" y="92" text-anchor="end">南墙</text>
+    <text x="522" y="551" text-anchor="middle" fill="#735632">矮柜原位</text>
+  </g>
+  <g transform="translate(726 92)">
+    <text font-size="17" letter-spacing="2" fill="#65726b">HABITABLE 3D   /   RAY 12</text>
+    <text y="67" font-size="35" font-weight="650">同一束光的去向</text>
+    <path d="M0 112H290" stroke="#c9c6ba"/>
+    <path d="M0 170H45" stroke="#be571b" stroke-width="5"/>
+    <text x="60" y="178" font-size="24">搬动前 · 柜顶</text>
+    <text y="242" font-size="50" font-weight="600" fill="#ac4c18">78 cm</text>
+    <path d="M0 311H46" stroke="#167363" stroke-width="5" stroke-dasharray="10 6"/>
+    <text x="60" y="319" font-size="24">搬动后 · 南墙</text>
+    <text y="383" font-size="50" font-weight="600" fill="#167363">11 cm</text>
+    <path d="M0 425H290" stroke="#c9c6ba"/>
+    <text y="469" font-size="20" fill="#53685e">太阳高度角 40°</text>
+    <text y="503" font-size="20" fill="#53685e">两处高度均从地板起算</text>
+  </g>
+  <text x="104" y="635" font-size="19" fill="#53685e">沿光线方向的竖直剖面</text>
+</g>
+</svg>
