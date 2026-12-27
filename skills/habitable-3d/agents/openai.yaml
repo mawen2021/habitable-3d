@@ -1,0 +1,4 @@
+interface:
+  display_name: "可居住 3D 世界"
+  short_description: "从项目资料、文字或多张图片构建可进入的三维空间，验证日照、通风和物理交互"
+  default_prompt: "使用 $habitable-3d，按当前项目的定稿和图文构建指定的可居住三维空间，并完成工程与交互验收。"
