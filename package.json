@@ -1,0 +1,23 @@
+{
+  "name": "habitable-3d",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An agent skill and offline geometry checks for rooms people can use.",
+  "type": "module",
+  "engines": { "node": ">=22.14" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "lint": "eslint skills tests tools --max-warnings=0",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm run build && npm run lint && npm run typecheck && npm test",
+    "demo": "node skills/habitable-3d/scripts/check.mjs examples/studio.json",
+    "install:skill": "node tools/install.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.4",
+    "eslint": "10.11.0",
+    "typescript": "6.0.3"
+  }
+}
