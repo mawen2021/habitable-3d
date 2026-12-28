@@ -1,16 +1,26 @@
 # Habitable 3D
 
-[中文说明](README.zh-CN.md) · [Agent skill](skills/habitable-3d/SKILL.md) · [Download the sample GLB](examples/studio.glb) · [Methods](docs/methods.md)
+[中文介绍](docs/intro.zh-CN.md) · [English introduction](docs/intro.en.md) · [中文安装指南](README.zh-CN.md) · [Install](#install-once-for-codex) · [示例模型 / Sample GLB](examples/studio.glb)
 
-**Moving one chest cleared three walking routes. It also let a ray of sunlight reach the south wall, 11 cm above the floor.**
+**房间搭好了，门能推开吗？**
 
-Habitable 3D is a Codex skill for building editable interiors from a brief, one or more photos, floor plans or an existing project. The included studio lets you test what changes when you move a piece of furniture, close a window or draw a shade.
+Habitable 3D 是一个可以跨项目使用的 Codex Skill。它配合项目里的三维工具，从文字、单张或多张照片、平面图或已有工程出发，搭建可编辑的房间。你可以用随附的单间示例检查开门、行走、日照和通风。
 
-[Read the story in Chinese](docs/story.zh-CN.md) · [Run the experiment](#try-a-failure-first)
+**You've built the room. Can you open the door?**
 
-![The Window Seat, a cutaway studio with a built-in bench, work desk, double bed and an inward-opening green door](docs/studio.png)
+Habitable 3D is a Codex skill that works with your project's 3D tools to build editable rooms from text, one or more photos, floor plans or existing scenes. Use the included studio to test door swing, walking routes, sunlight and ventilation.
 
-*The Window Seat* · 5.8 × 4.4 m · [Scene data](examples/studio.json) · [Procedural model](demo/render.py). The illustration and the checks read the same room dimensions, openings and furniture footprints.
+![窗边一席 / The Window Seat, a cutaway studio with a built-in bench, work desk, double bed and an inward-opening green door](docs/studio.png)
+
+**《窗边一席》 · The Window Seat** · 5.8 × 4.4 m
+
+把矮柜从门后移到床尾，通往床边、书桌前和窗边的三条路就都通了。一束原本落在柜顶的阳光，照到了南墙离地 11 厘米的位置。
+
+Moving the chest from behind the door to the foot of the bed cleared all three routes. A ray that had fallen on the chest now reached the south wall, 11 cm above the floor.
+
+[中文开发手记](docs/story.zh-CN.md) · [Run the experiment](#try-a-failure-first) · [Agent skill](skills/habitable-3d/SKILL.md) · [Methods](docs/methods.md)
+
+The [procedural model](demo/render.py) and the checks read the same room dimensions, openings and furniture footprints from the [scene data](examples/studio.json).
 
 ## Try a failure first
 

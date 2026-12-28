@@ -1,6 +1,6 @@
 # Habitable 3D · 可居住三维空间
 
-[English](README.md) · [技能入口](skills/habitable-3d/SKILL.md) · [可编辑示例模型](examples/studio.glb) · [相关项目](docs/related-work.md#中文对照)
+[项目介绍](docs/intro.zh-CN.md) · [English](README.md) · [技能入口](skills/habitable-3d/SKILL.md) · [可编辑示例模型](examples/studio.glb) · [相关项目](docs/related-work.md#中文对照)
 
 **把门后的矮柜挪到床尾，三条路都通了。原本落在柜顶的阳光，也照到了南墙上。**
 
